@@ -1,0 +1,6 @@
+{
+  "name": "Sankalp Focus",
+  "description": "Gamified study habit tracker, coin-gated app blocker, and political rank progression system in Obsidian & Royal Gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

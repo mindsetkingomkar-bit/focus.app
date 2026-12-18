@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sankalp Focus</string>
+    <string name="accessibility_service_description">Monitors active foreground apps to enforce coin-gated study locks on distracting apps and protects study focus sessions against bypass.</string>
+    <string name="device_admin_label">Sankalp Focus Shield</string>
+    <string name="device_admin_description">Protects Sankalp Focus from accidental or impulsive uninstallation while active study goals or coin locks are in place.</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_cabinet">Cabinet</string>
+    <string name="nav_settings">Settings</string>
+</resources>
